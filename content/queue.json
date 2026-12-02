@@ -1784,6 +1784,138 @@
       ],
       "status": "queued",
       "source": "daily-cycle"
+    },
+    {
+      "id": "navigating-o-hare-to-downtown-chicago-traffic-and-toll-costs-for-private-car-ser",
+      "slug": "navigating-o-hare-to-downtown-chicago-traffic-and-toll-costs-for-private-car-ser",
+      "title": "Navigating O'Hare to Downtown Chicago Traffic and Toll Costs for Private Car Service",
+      "description": "An informational breakdown of typical travel times, I-90 Jane Addams tollway fees, and peak congestion periods when booking an airport black car or SUV from ORD into the Loop.",
+      "tags": [
+        "ohare",
+        "car-service",
+        "traffic",
+        "tolls",
+        "costs"
+      ],
+      "hub": "/costs/",
+      "outline": [
+        "Typical drive times from O'Hare to Downtown Chicago by time of day",
+        "Understanding I-90 toll costs and electronic pass requirements for private vehicles",
+        "Peak vs. off-peak flat rates vs. hourly pricing models",
+        "How flight delays and baggage claim wait times impact car service fees"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "architectural-boat-tour-group-transportation-logistics-getting-to-chicago-s-rive",
+      "slug": "architectural-boat-tour-group-transportation-logistics-getting-to-chicago-s-rive",
+      "title": "Architectural Boat Tour Group Transportation Logistics: Getting to Chicago's Riverwalk",
+      "description": "A planning guide for coordinating group transit from downtown hotels or suburban train stations to Chicago River architectural cruise departures.",
+      "tags": [
+        "group-transport",
+        "riverwalk",
+        "boat-tour",
+        "logistics",
+        "downtown-chicago"
+      ],
+      "hub": "/guides/",
+      "outline": [
+        "Coordinating drop-off zones along the Chicago Riverwalk and Michigan Avenue",
+        "Comparing mini-bus vs. sprinter van parking and staging constraints downtown",
+        "Timing transit from Union Station or Ogilvie Transportation Center for suburban attendees",
+        "Managing multi-group departures for corporate summer outings"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "arterial-street-closures-and-bus-staging-for-chicago-marathon-weekend",
+      "slug": "arterial-street-closures-and-bus-staging-for-chicago-marathon-weekend",
+      "title": "Arterial Street Closures and Bus Staging for Chicago Marathon Weekend",
+      "description": "Essential route-planning information for ground transportation and shuttle buses navigating road closures across North and West Side neighborhoods during marathon weekend.",
+      "tags": [
+        "chicago-marathon",
+        "street-closures",
+        "bus-staging",
+        "fall-events",
+        "logistics"
+      ],
+      "hub": "/events/",
+      "outline": [
+        "Overview of course-related street closures in Lincoln Park, Lakeview, and the Loop",
+        "Designated staging and pick-up zones for spectator groups outside the hard-closure perimeter",
+        "How to coordinate hotel-to-course transportation for visiting running teams",
+        "Alternative routes for suburban shuttle drivers entering the city on race Sunday"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "coordinating-guest-shuttles-for-historic-downtown-chicago-hotel-room-blocks",
+      "slug": "coordinating-guest-shuttles-for-historic-downtown-chicago-hotel-room-blocks",
+      "title": "Coordinating Guest Shuttles for Historic Downtown Chicago Hotel Room Blocks",
+      "description": "A logistical timeline and routing guide for moving wedding guests between historic Gold Coast or Loop hotels and non-traditional reception venues.",
+      "tags": [
+        "hotel-blocks",
+        "wedding-shuttles",
+        "downtown-venues",
+        "logistics",
+        "timelines"
+      ],
+      "hub": "/venues/",
+      "outline": [
+        "Addressing narrow loading zones and valet restrictions at historic Loop hotels",
+        "Drafting a precise multi-run shuttle schedule for 100+ wedding guests",
+        "Accounting for drawbridge openings and Chicago river traffic delays on transit routes",
+        "Working with venue coordinators on street-level bus parking permits"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "suburban-metra-station-parking-vs-private-shuttle-rental-for-chicagoland-commute",
+      "slug": "suburban-metra-station-parking-vs-private-shuttle-rental-for-chicagoland-commute",
+      "title": "Suburban Metra Station Parking vs. Private Shuttle Rental for Chicagoland Commuter Groups",
+      "description": "A cost-benefit analysis comparing individual Metra train fares and station parking fees against hiring a private mini-bus for suburban groups heading into the city.",
+      "tags": [
+        "metra",
+        "suburbs",
+        "group-transport",
+        "cost-comparison",
+        "parking"
+      ],
+      "hub": "/costs/",
+      "outline": [
+        "Breakdown of Metra weekend passes, zone fares, and suburban station parking costs",
+        "Per-person cost comparisons for groups of 15 to 30 passengers",
+        "Flexibility and door-to-door advantages of private mini-buses over fixed commuter rail schedules",
+        "Navigating last train departure times versus late-night private charter flexibility"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "navigating-taste-of-chicago-parking-traffic-and-group-drop-off-points-in-grant-p",
+      "slug": "navigating-taste-of-chicago-parking-traffic-and-group-drop-off-points-in-grant-p",
+      "title": "Navigating Taste of Chicago Parking, Traffic, and Group Drop-Off Points in Grant Park",
+      "description": "A visitor's guide to managing group drop-offs and parking logistics around Buckingham Fountain and Grant Park during the annual Taste of Chicago festival.",
+      "tags": [
+        "taste-of-chicago",
+        "grant-park",
+        "festival-transport",
+        "drop-off-zones",
+        "summer-events"
+      ],
+      "hub": "/events/",
+      "outline": [
+        "Designated commercial vehicle and bus drop-off zones near Columbus Drive",
+        "Navigating Lake Shore Drive and Michigan Avenue congestion during festival hours",
+        "Comparing CTA bus/train group options vs. private sprinter van rentals",
+        "Tips for coordinating staggered group pick-ups at the end of the day"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
     }
   ]
 }
