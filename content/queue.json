@@ -1686,8 +1686,11 @@
         "Budgeting for the sprinter van rental alongside other party expenses.",
         "Tips for booking and maximizing your sprinter van experience."
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-04",
+      "published_path": "content/posts/planning-a-chicago-bachelorette-party-sprinter-van-itinerary-budget-downtown.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "how-far-in-advance-to-book-a-shuttle-service-for-a-suburban-chicago-wedding-fall",
