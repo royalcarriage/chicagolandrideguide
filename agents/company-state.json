@@ -2,9 +2,9 @@
   "company": "Chicagoland Ride Guide",
   "created": "2026-07-26",
   "mission": "Independent Chicagoland ground-transportation cost data and planning guides; monetize via AdSense + disclosed operator referrals.",
-  "cycleCount": 132,
+  "cycleCount": 133,
   "lastCycle": {
-    "at": "2026-12-04T16:04:31.409Z",
+    "at": "2026-12-05T16:03:29.087Z",
     "health": {
       "/": "ERR",
       "/costs/": "ERR",
@@ -12,8 +12,8 @@
       "/sitemap.xml": "ERR",
       "/ads.txt": "ERR"
     },
-    "queued": 11,
-    "published": 69,
+    "queued": 10,
+    "published": 70,
     "publishedNow": false
   }
 }
