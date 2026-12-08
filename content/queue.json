@@ -1713,8 +1713,11 @@
         "What happens if you book too late?",
         "Tips for securing your preferred transportation provider."
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-08",
+      "published_path": "content/posts/how-far-in-advance-to-book-a-shuttle-service-for-a-suburban-chicago-wedding-fall.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "cost-breakdown-party-bus-vs-sprinter-van-for-a-chicago-blackhawks-game-day-exper",
