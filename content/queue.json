@@ -1740,8 +1740,11 @@
         "Which vehicle offers better value for your group's needs?",
         "Booking considerations for game day transportation."
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-11",
+      "published_path": "content/posts/cost-breakdown-party-bus-vs-sprinter-van-for-a-chicago-blackhawks-game-day-exper.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "navigating-wedding-shuttle-logistics-for-suburban-chicago-venues-a-spring-guide",
