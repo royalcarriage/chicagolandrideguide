@@ -1767,8 +1767,11 @@
         "Communicating shuttle information to your guests effectively.",
         "Contingency planning for spring weather disruptions."
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-15",
+      "published_path": "content/posts/navigating-wedding-shuttle-logistics-for-suburban-chicago-venues-a-spring-guide.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "how-much-does-a-charter-bus-cost-for-a-chicago-suburban-wedding-guest-shuttle",
