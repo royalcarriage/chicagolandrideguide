@@ -1794,8 +1794,11 @@
         "Tips for obtaining accurate and competitive quotes.",
         "Budgeting for a charter bus for your wedding."
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-18",
+      "published_path": "content/posts/how-much-does-a-charter-bus-cost-for-a-chicago-suburban-wedding-guest-shuttle.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "navigating-o-hare-to-downtown-chicago-traffic-and-toll-costs-for-private-car-ser",
