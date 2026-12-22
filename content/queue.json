@@ -1819,8 +1819,11 @@
         "Peak vs. off-peak flat rates vs. hourly pricing models",
         "How flight delays and baggage claim wait times impact car service fees"
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-22",
+      "published_path": "content/posts/navigating-o-hare-to-downtown-chicago-traffic-and-toll-costs-for-private-car-ser.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "architectural-boat-tour-group-transportation-logistics-getting-to-chicago-s-rive",
