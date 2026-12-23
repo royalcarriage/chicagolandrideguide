@@ -1934,6 +1934,102 @@
       ],
       "status": "queued",
       "source": "daily-cycle"
+    },
+    {
+      "id": "cost-of-charter-bus-vs-sprinter-van-for-suburban-chicago-wedding-guest-shuttles",
+      "slug": "cost-of-charter-bus-vs-sprinter-van-for-suburban-chicago-wedding-guest-shuttles",
+      "title": "Cost of Charter Bus vs. Sprinter Van for Suburban Chicago Wedding Guest Shuttles",
+      "description": "A detailed breakdown of the costs associated with charter buses and sprinter vans for wedding guest transportation in Chicago suburbs, helping couples budget effectively.",
+      "tags": [
+        "wedding transportation",
+        "suburban chicago",
+        "charter bus",
+        "sprinter van",
+        "guest shuttle"
+      ],
+      "hub": "/costs/",
+      "outline": [
+        "Understanding the differences: Charter Bus vs. Sprinter Van",
+        "Factors influencing cost for each vehicle type",
+        "Average cost ranges for charter buses in suburban Chicago weddings",
+        "Average cost ranges for sprinter vans in suburban Chicago weddings",
+        "When to choose a charter bus vs. a sprinter van for your wedding",
+        "Tips for getting the best quotes and saving money"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "planning-group-transportation-for-a-chicago-architectural-boat-tour-logistics-co",
+      "slug": "planning-group-transportation-for-a-chicago-architectural-boat-tour-logistics-co",
+      "title": "Planning Group Transportation for a Chicago Architectural Boat Tour: Logistics & Costs",
+      "description": "Navigate the logistics and understand the costs involved in arranging group transportation to Chicago's riverfront for an architectural boat tour.",
+      "tags": [
+        "group transportation",
+        "chicago riverfront",
+        "architectural boat tour",
+        "event logistics",
+        "planning"
+      ],
+      "hub": "/guides/",
+      "outline": [
+        "Assessing group size and transportation needs",
+        "Options for group transport to the riverfront (shuttles, buses, etc.)",
+        "Estimating transportation costs based on vehicle type and duration",
+        "Key drop-off and pick-up points near boat tour departure locations",
+        "Contingency planning for weather and traffic",
+        "Booking timelines for group transportation"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "navigating-arterial-street-closures-and-bus-staging-for-chicago-marathon-weekend",
+      "slug": "navigating-arterial-street-closures-and-bus-staging-for-chicago-marathon-weekend",
+      "title": "Navigating Arterial Street Closures and Bus Staging for Chicago Marathon Weekend",
+      "description": "A guide for event organizers and attendees on understanding arterial street closures and bus staging areas during Chicago Marathon weekend to ensure smooth group transportation.",
+      "tags": [
+        "chicago marathon",
+        "event logistics",
+        "street closures",
+        "bus staging",
+        "group transportation"
+      ],
+      "hub": "/events/",
+      "outline": [
+        "Understanding the impact of marathon closures on ground transportation",
+        "Identifying official bus staging zones and their accessibility",
+        "Strategies for pre-event communication with transportation providers",
+        "Alternative routes and drop-off points for event attendees",
+        "Timing considerations for group arrivals and departures",
+        "Working with city regulations for event transportation"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
+    },
+    {
+      "id": "coordinating-guest-shuttles-for-historic-downtown-chicago-hotel-room-blocks-a-pl",
+      "slug": "coordinating-guest-shuttles-for-historic-downtown-chicago-hotel-room-blocks-a-pl",
+      "title": "Coordinating Guest Shuttles for Historic Downtown Chicago Hotel Room Blocks: A Planning Guide",
+      "description": "Learn how to effectively coordinate shuttle services for guests staying in historic downtown Chicago hotel room blocks, ensuring seamless transit to events and attractions.",
+      "tags": [
+        "wedding planning",
+        "downtown chicago",
+        "hotel room blocks",
+        "guest shuttles",
+        "event logistics"
+      ],
+      "hub": "/venues/",
+      "outline": [
+        "Assessing shuttle needs based on hotel locations and event venues",
+        "Choosing the right shuttle vehicle for downtown Chicago's streets",
+        "Developing a shuttle schedule that accounts for historic district traffic",
+        "Cost considerations for downtown shuttle services",
+        "Communicating shuttle details clearly to wedding guests",
+        "Contingency plans for unexpected delays or route changes"
+      ],
+      "status": "queued",
+      "source": "daily-cycle"
     }
   ]
 }
