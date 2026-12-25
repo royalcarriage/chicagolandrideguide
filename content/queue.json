@@ -1844,8 +1844,11 @@
         "Timing transit from Union Station or Ogilvie Transportation Center for suburban attendees",
         "Managing multi-group departures for corporate summer outings"
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-25",
+      "published_path": "content/posts/architectural-boat-tour-group-transportation-logistics-getting-to-chicago-s-rive.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "arterial-street-closures-and-bus-staging-for-chicago-marathon-weekend",
