@@ -1869,8 +1869,11 @@
         "How to coordinate hotel-to-course transportation for visiting running teams",
         "Alternative routes for suburban shuttle drivers entering the city on race Sunday"
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2026-12-29",
+      "published_path": "content/posts/arterial-street-closures-and-bus-staging-for-chicago-marathon-weekend.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "coordinating-guest-shuttles-for-historic-downtown-chicago-hotel-room-blocks",
