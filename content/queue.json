@@ -1894,8 +1894,11 @@
         "Accounting for drawbridge openings and Chicago river traffic delays on transit routes",
         "Working with venue coordinators on street-level bus parking permits"
       ],
-      "status": "queued",
-      "source": "daily-cycle"
+      "status": "published",
+      "source": "daily-cycle",
+      "published_at": "2027-01-01",
+      "published_path": "content/posts/coordinating-guest-shuttles-for-historic-downtown-chicago-hotel-room-blocks.md",
+      "llm_provider": "gemini"
     },
     {
       "id": "suburban-metra-station-parking-vs-private-shuttle-rental-for-chicagoland-commute",
